@@ -1,0 +1,22 @@
+[project]
+name = "industrial-maintenance-eda"
+version = "1.0.0"
+description = "Análise exploratória de falhas e condições operacionais industriais"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+authors = [{name = "Abdiel Souza"}]
+dependencies = [
+    "polars>=1.30,<2",
+    "matplotlib>=3.8,<4",
+    "seaborn>=0.13,<0.14",
+    "scipy>=1.13,<2",
+    "pandas>=2.2,<4",
+    "pyarrow>=16",
+    "jupyterlab>=4.2,<5",
+    "nbclient>=0.10,<1",
+    "nbformat>=5.10,<6",
+    "ipykernel>=6.29,<8",
+]
+
+[tool.uv]
+package = false

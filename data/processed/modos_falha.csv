@@ -1,0 +1,6 @@
+modo,descricao,indicadores_positivos,com_falha_geral
+HDF,Dissipação térmica (HDF),115,115
+OSF,Sobrecarga (OSF),98,98
+PWF,Potência (PWF),95,95
+TWF,Desgaste (TWF),46,46
+RNF,Aleatória (RNF),19,1
